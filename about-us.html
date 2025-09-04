@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="website.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #575555;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+    }
+
+    .container1 {
+      margin-top: 100px;
+    }
+
+    .section {
+      margin: 20px 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .about-us {
+      font-size: 2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .info-block img {
+      max-width: 100%;
+      height: auto;
+      border: 5px solid rgb(255, 191, 0);
+      border-radius: 25px;
+    }
+
+    .info-block p {
+      color: #ffc107;
+      font-size: 1.25rem;
+      line-height: 2;
+      text-align: justify;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 20px rgba(255, 191, 0, 0.6);
+      transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    }
+
+    .card {
+      border: 2px solid rgba(255, 191, 0, 0.6);
+      
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Brand</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="website.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="socials.html">Socials</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container1">
+    <section class="section">
+      <div class="about-us text-warning">About Us</div>
+      <h3 class="text-warning">GD's History</h3>
+    </section>
+
+    <div class="container mb-5">
+      <div class="row align-items-center info-block">
+        <div class="col-md-6">
+          <p>Good Dinner, popularly known as GD, is one of the world’s largest and most recognizable dinner chains, specializing in continental food. Founded by xxxxx, GD has grown from a humble roadside restaurant to a global brand with thousands of outlets worldwide.
+            <br><br>
+            Good Dinner is more than just a meal—it’s an experience that satisfies the senses, brings people together, and creates lasting memories. Whether it’s a home-cooked feast, a romantic date-night meal, or a comforting takeout indulgence, the best dinners balance flavor, presentation, and atmosphere.
+          </p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="dinner owner.jpg" alt="Owner of Good Dinner">
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-5">
+      <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center text-center">
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body bg-dark">
+              <h5 class="card-title text-warning">Our Mission</h5>
+              <p class="card-text text-warning">We aim to bring the finest continental flavors to your table, making every meal an unforgettable experience.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body bg-dark">
+              <h5 class="card-title text-warning">Fresh Ingredients</h5>
+              <p class="card-text text-warning">Every dish is crafted using only the freshest ingredients sourced locally to ensure quality and taste.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body bg-dark">
+              <h5 class="card-title text-warning">Customer First</h5>
+              <p class="card-text text-warning">Our customers are at the heart of everything we do, from our friendly service to our cozy ambiance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container text-muted text-center py-3 mt-5">
+      <h5 id="text5">
+        Copyright &copy; 2021
+        <a class="text-warning text-decoration-none" href="#about">
+          All rights are reserved by<br>
+          Restaurant name
+        </a>
+      </h5>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
